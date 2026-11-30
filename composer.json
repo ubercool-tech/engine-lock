@@ -1,0 +1,25 @@
+{
+  "name": "ubercool-tech/engine-lock",
+  "description": "Simple Architecture Framework Lock Component",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "Engine\\Lock\\": "src/"
+    }
+  },
+  "authors": [
+    {
+      "name": "Sergei Rybakov",
+      "email": "ubercool.tech@gmail.com"
+    }
+  ],
+  "require": {
+    "ubercool-tech/engine-core": "^2.0.1"
+  },
+  "config": {
+    "allow-plugins": {
+      "php-http/discovery": true
+    }
+  }
+}
